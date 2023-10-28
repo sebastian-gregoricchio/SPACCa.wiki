@@ -8,13 +8,15 @@
 
 Welcome to the Wiki documentation of the `SPACCa` pipeline! [<img src="https://raw.githubusercontent.com/sebastian-gregoricchio/SPACCa/main/resources/SPACCa_logo.svg" align="right" height = 150/>](https://sebastian-gregoricchio.github.io/SPACCa)
 
-1. [Introduction](https://github.com/sebastian-gregoricchio/SPACCa/wiki/1.-Introduction)
-2. [Installation and dependencies](https://github.com/sebastian-gregoricchio/SPACCa/wiki/2.-Installation-and-dependencies)
-3. [DNA mapping](https://github.com/sebastian-gregoricchio/SPACCa/wiki/3.-DNA-mapping)
-4. [Conversion of CRAM-to-BAM](https://github.com/sebastian-gregoricchio/SPACCa/wiki/4.-Conversion-of-CRAM‐to‐BAM)
-5. [Peak calling and normalization](https://github.com/sebastian-gregoricchio/SPACCa/wiki/5.-Peak-calling-and-normalization)
-
-
-6. [Example and Test data](https://github.com/sebastian-gregoricchio/SPACCa/wiki/5.-Example-and-Test-data)
-7. [Package info and releases](https://github.com/sebastian-gregoricchio/SPACCa/wiki/6.-Package-info-and-releases)
-8. [Citations](https://github.com/sebastian-gregoricchio/SPACCa/wiki/7.-Citations)
+1. [Introduction](https://github.com/sebastian-gregoricchio/SPACCa/wiki/01.-Introduction)
+2. [Installation and dependencies](https://github.com/sebastian-gregoricchio/SPACCa/wiki/02.-Installation-and-dependencies)
+3. [DNA mapping](https://github.com/sebastian-gregoricchio/SPACCa/wiki/03.-DNA-mapping)
+4. [Conversion of CRAM-to-BAM](https://github.com/sebastian-gregoricchio/SPACCa/wiki/04.-Conversion-of-CRAM‐to‐BAM)
+5. [Peak calling and normalization](https://github.com/sebastian-gregoricchio/SPACCa/wiki/05.-Peak-calling-and-normalization)
+6. [GC bias correction](https://github.com/sebastian-gregoricchio/SPACCa/wiki/06.-GC-bias-correction)
+7. [Copy Number Variation detection](https://github.com/sebastian-gregoricchio/SPACCa/wiki/07.-Copy-Number-Variation-detection)
+8. [SNP and InDel detection](https://github.com/sebastian-gregoricchio/SPACCa/wiki/08.-SNP-and-InDel-detection)
+9. [Example for testing](https://github.com/sebastian-gregoricchio/SPACCa/wiki/09.-Example-for-testing)
+10. [Troubleshooting](https://github.com/sebastian-gregoricchio/SPACCa/wiki/10.-Troubleshooting)
+11. [Package info and releases](https://github.com/sebastian-gregoricchio/SPACCa/wiki/11.-Package-info-and-releases)
+12. [Citations](https://github.com/sebastian-gregoricchio/SPACCa/wiki/12.-Citations)
