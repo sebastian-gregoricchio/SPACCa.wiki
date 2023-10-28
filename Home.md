@@ -11,7 +11,7 @@ Welcome to the Wiki documentation of the `SPACCa` pipeline! [<img src="https://r
 1. [Introduction](https://github.com/sebastian-gregoricchio/SPACCa/wiki/1.-Introduction)
 2. [Installation and dependencies](https://github.com/sebastian-gregoricchio/SPACCa/wiki/2.-Installation-and-dependencies)
 3. [Run DNA mapping](https://github.com/sebastian-gregoricchio/SPACCa/wiki/3.-Run-DNA-mapping)
-4. [Conversion of CRAM-to-BAM](https://github.com/sebastian-gregoricchio/SPACCa/wiki/4.-Conversion-of-CRAM-to-BAM)
+4. [Conversion of CRAM-to-BAM](https://github.com/sebastian-gregoricchio/SPACCa/wiki/4.-Conversion-of-CRAM‐to‐BAM)
 
 5. [Example and Test data](https://github.com/sebastian-gregoricchio/SPACCa/wiki/5.-Example-and-Test-data)
 6. [Package info and releases](https://github.com/sebastian-gregoricchio/SPACCa/wiki/6.-Package-info-and-releases)
