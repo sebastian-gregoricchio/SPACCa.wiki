@@ -6,7 +6,7 @@
 ![visits](https://badges.pufler.dev/visits/sebastian-gregoricchio/SPACCa)
 ![downloads](https://img.shields.io/github/downloads/sebastian-gregoricchio/SPACCa/total.svg)--->
 
-Welcome to the Wiki documentation of the `SPACCa` pipeline! [<img src="https://raw.githubusercontent.com/sebastian-gregoricchio/SPACCa/main/resources/SPACCa_logo.svg" align="right" height = 150/>](https://sebastian-gregoricchio.github.io/SPACCa)
+Welcome to the Wiki documentation of the `SPACCa` pipeline! [<img src="https://raw.githubusercontent.com/sebastian-gregoricchio/SPACCa/main/resources/SPACCa_logo.svg" align="right" height = 300/>](https://sebastian-gregoricchio.github.io/SPACCa)
 
 1. [Introduction](https://github.com/sebastian-gregoricchio/SPACCa/wiki/01.-Introduction)
 2. [Installation and dependencies](https://github.com/sebastian-gregoricchio/SPACCa/wiki/02.-Installation-and-dependencies)
