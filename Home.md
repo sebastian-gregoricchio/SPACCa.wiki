@@ -8,6 +8,8 @@
 
 Welcome to the Wiki documentation of the `SPACCa` pipeline! [<img src="https://raw.githubusercontent.com/sebastian-gregoricchio/SPACCa/main/resources/SPACCa_logo.svg" align="right" height = 300/>](https://sebastian-gregoricchio.github.io/SPACCa)
 
+`SPACCa` is a **S**nakemake-base **P**ipeline for the **A**nalyses of **C**hIP-seq data in **Ca**ncer samples. It allows the mapping of fastq files (both paired- and single-end) as well as other downstream analyses starting from the bam files (i.e., mapping filtering, sample correlation, peak calling). The latter, include data normalization, peak calling, GC-bias correction, Copy Number Variation (CNV) detection and signal correction and, identification of SNP/InDel at ChIP-seq peaks.
+
 1. [Introduction](https://github.com/sebastian-gregoricchio/SPACCa/wiki/01.-Introduction)
 2. [Installation and dependencies](https://github.com/sebastian-gregoricchio/SPACCa/wiki/02.-Installation-and-dependencies)
 3. [DNA mapping](https://github.com/sebastian-gregoricchio/SPACCa/wiki/03.-DNA-mapping)
@@ -20,3 +22,8 @@ Welcome to the Wiki documentation of the `SPACCa` pipeline! [<img src="https://r
 10. [Troubleshooting](https://github.com/sebastian-gregoricchio/SPACCa/wiki/10.-Troubleshooting)
 11. [Package info and releases](https://github.com/sebastian-gregoricchio/SPACCa/wiki/11.-Package-info-and-releases)
 12. [Citations](https://github.com/sebastian-gregoricchio/SPACCa/wiki/12.-Citations)
+
+<br>
+
+
+*Fun fact: in italian slang when something "spacca" it means that it rocks.*
